@@ -1,0 +1,17 @@
+Welcome to the bl-template wiki!
+
+# Options for the class.
+
+### Title Page options
+There are two title page options available in the Class. 
+
+Option A is adapted from the CS template:
+`\documentclass[titleA]{bl-class}`
+Will give you the following title page:
+![](https://ibb.co/eWHL3b)
+
+Option B is a variation of the classic Cambridge cover:
+`\documentclass[titleB]{bl-class}`
+Will give you the following title page:
+![](https://ibb.co/bthbbw)
+
