@@ -6,8 +6,10 @@ Welcome to the bl-template wiki!
 There are two title options in the class: titleA and titleB. For example, to include title A we simple write: `\documentclass[titleA]{bl-class}`.
 
 Title A:
-![](https://i.imgur.com/N1pVyr4.png)
+
+![titleA](https://i.imgur.com/N1pVyr4.png)
 
 Title B:
-![](https://i.imgur.com/N1pVyr4.png)
+
+![titleB](https://i.imgur.com/N1pVyr4.png)
 
