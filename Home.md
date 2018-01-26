@@ -3,11 +3,11 @@ Welcome to the bl-template wiki!
 # Options for the class.
 
 ### Title Page options
-There are two title page options available in the Class. 
+There are two title options in the class: titleA and titleB. For example, to include title A we simple write: `\documentclass[titleA]{bl-class}`.
 
-Option A is adapted from the CS template: `\documentclass[titleA]{bl-class}`
+Title A:
 ![](https://i.imgur.com/N1pVyr4.png)
 
-Option B is a variation of the classic Cambridge cover: `\documentclass[titleB]{bl-class}`
+Title B:
 ![](https://i.imgur.com/N1pVyr4.png)
 
